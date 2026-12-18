@@ -196,4 +196,27 @@ export const modelPricing: ModelPricing[] = [
     sourceUrl: "https://api-docs.deepseek.com/quick_start/pricing/",
     lastVerified: "2026-12-18",
   },
+    // Groq (hosted open-weight models)
+  {
+    id: "openai/gpt-oss-120b",
+    name: "GPT-OSS 120B (Groq)",
+    provider: "Groq",
+    inputPricePerMillion: 0.33,
+    outputPricePerMillion: 0.71,
+    cachedInputPricePerMillion: 0.165,
+    qualityTier: "frontier",
+    sourceUrl: "https://console.groq.com/docs/models",
+    lastVerified: "2026-12-18",
+  },
+  {
+    id: "openai/gpt-oss-20b",
+    name: "GPT-OSS 20B (Groq)",
+    provider: "Groq",
+    inputPricePerMillion: 0.17,
+    outputPricePerMillion: 0.36,
+    cachedInputPricePerMillion: 0.085,
+    qualityTier: "small",
+    sourceUrl: "https://console.groq.com/docs/models",
+    lastVerified: "2026-12-18",
+  },
 ];
