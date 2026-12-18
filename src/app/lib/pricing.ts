@@ -173,4 +173,27 @@ export const modelPricing: ModelPricing[] = [
     sourceUrl: "https://docs.mistral.ai/inference/pricing",
     lastVerified: "2026-12-18",
   },
+    // DeepSeek
+  {
+    id: "deepseek-v4-pro",
+    name: "DeepSeek V4 Pro",
+    provider: "DeepSeek",
+    inputPricePerMillion: 0.66,
+    outputPricePerMillion: 1.98,
+    cachedInputPricePerMillion: 0.022,
+    qualityTier: "frontier",
+    sourceUrl: "https://api-docs.deepseek.com/quick_start/pricing/",
+    lastVerified: "2026-12-18",
+  },
+  {
+    id: "deepseek-flash",
+    name: "DeepSeek V4.1 Flash",
+    provider: "DeepSeek",
+    inputPricePerMillion: 0.30,
+    outputPricePerMillion: 1.20,
+    cachedInputPricePerMillion: 0.006,
+    qualityTier: "small",
+    sourceUrl: "https://api-docs.deepseek.com/quick_start/pricing/",
+    lastVerified: "2026-12-18",
+  },
 ];
